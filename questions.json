@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Which conjunction best completes the sentence? <br>\"I like to read comics, ___ my brother prefers watching movies.\"",
+    "options": ["or", "but", "so"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Which conjunction best completes the sentence? <br>\"___ you finish your vegetables, you can have dessert.\"",
+    "options": ["Although", "Because", "After"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Which conjunction pair best completes the sentence? <br>\"___ my mom ___ my dad can drive me to school today.\"",
+    "options": ["either/and", "neither/nor", "both/or"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Which conjunction best completes the sentence? <br>\"Should we walk to the park ___ take the bus?\"",
+    "options": ["or", "and", "for"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Which conjunction best completes the sentence? <br>\"I'll call you ___ I arrive at the station.\"",
+    "options": ["when", "unless", "yet"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Which conjunction pair best completes the sentence? <br>\"This story is ___ funny ___ exciting.\"",
+    "options": ["not only/but also", "either/or", "whether/or"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Which conjunction best completes the sentence? <br>\"I studied hard for the test, ___ I got a good grade.\"",
+    "options": ["so", "nor", "yet"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Which conjunction best completes the sentence? <br>\"___ it's raining, we'll have the party indoors.\"",
+    "options": ["But", "And", "Since"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Which conjunction pair best completes the sentence? <br>\"___ you apologise ___ you'll be in trouble.\"",
+    "options": ["both/and", "either/or", "neither/nor"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Which conjunction best completes the sentence? <br>\"I wanted to go swimming, ___ the pool was closed.\"",
+    "options": ["for", "but", "so"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "Identify the coordinating conjunction in this sentence: <br>\"We can go to the beach or visit the museum.\"",
+    "options": ["can", "or", "visit"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "Identify the subordinating conjunction in this sentence: <br>\"Although it was raining, we still had fun.\"",
+    "options": ["Although", "was", "still"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "Identify the correlative conjunction in this sentence: <br>\"Both my sister and my brother play soccer.\"",
+    "options": ["Both/and", "Both/my", "and/my"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "Identify the coordinating conjunction in this sentence: <br>\"I wanted to buy the comic, but I didn't have enough money.\"",
+    "options": ["wanted", "but", "have"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Identify the subordinating conjunction in this sentence: <br>\"We'll start eating when everyone arrives.\"",
+    "options": ["We'll", "when", "arrives"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "Spot the error: <br>\"Neither my sister or my brother can swim.\"",
+    "options": ["Neither", "or", "can"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Spot the error: <br>\"Both my dog as well as my cat are sleeping.\"",
+    "options": ["Both", "as well as", "are"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Which word is a subordinating conjunction?",
+    "options": ["after", "and", "but"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Identify the dependent clause in this sentence: <br>\"Although it was cold, we played outside.\"",
+    "options": ["we played outside", "it was cold", "Although it was cold"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "Which sentence uses 'because' correctly?",
+    "options": ["Because she laughed at the joke.", "She left because she was late.", "Because the dog barked loudly."],
+    "correct": 1
+  }
+]
